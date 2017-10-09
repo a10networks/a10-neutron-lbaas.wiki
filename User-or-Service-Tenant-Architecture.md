@@ -1,0 +1,3 @@
+The service tenant architecture does address specific problems associated with having the tenant manage the actual service VM or has access to undermined the service by deleting the VM that resides in the tenant space. In the diagram below we depict the notion of a service VM service a tenant but not the tenant does not have access the Service VM.
+![](https://cloud.githubusercontent.com/assets/4080820/15558275/1e170f02-2296-11e6-9720-d4aa42521b3f.png)
+With the service tenant as the proxy we can isolate the service VM from the tenant consumer. This leads to a stable infrastructure that is integrated at the service layer but independent from the supporting resource.  
