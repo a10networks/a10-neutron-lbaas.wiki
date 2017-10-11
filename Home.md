@@ -6,7 +6,7 @@ Disclaimer: This wiki may contain forward looking statements that are not public
 
 [Technology Overview](/a10networks/a10-neutron-lbaas/wiki/Technology-Overview)
 
-[A10 Openstack Architecture and Deployment](/a10networks/a10-neutron-lbaas/wiki/A10 OpenStack Architecture and Deployment)
+[A10 Openstack Architecture and Deployment](/a10networks/a10-neutron-lbaas/wiki/A10-OpenStack-Architecture-and-Deployment)
 
 [ACOS Cloud Ready Capabilities](/a10networks/a10-neutron-lbaas/wiki/ACOS-Cloud-Ready-Capabilities)
 
