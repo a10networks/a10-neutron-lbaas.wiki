@@ -2,9 +2,7 @@ Welcome to the a10-neutron-lbaas wiki!
 
 Disclaimer: This wiki may contain forward looking statements that are not public. The development, release, and timing of any features or functionality described for A10’s products remains at the sole discretion of A10 Networks. All statements regarding A10’s plans, directions, and intent are subject to change or withdrawal without notice.
 
-[Quick Deploy Guide](
-/a10networks/a10-neutron-lbaas/wiki/Quick-Deploy-Guide-for:-a10-neutron-lbaas-LBaaS-Driver-for-Scaleout-Architecture
-)
+[Quick Deploy Guide](/a10networks/a10-neutron-lbaas/wiki/Quick-Deploy-Guide-for:-a10-neutron-lbaas-LBaaS-Driver-for-Scaleout-Architecture)
 
 [Technology Overview](/a10networks/a10-neutron-lbaas/wiki/Technology-Overview)
 
